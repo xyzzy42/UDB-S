@@ -402,15 +402,10 @@
       (net 1 "GND") (pinfunction "MountPin") (pintype "passive") (tstamp e4ca3aec-2592-44e0-86a5-bb0777f4048d))
     (pad "MP" smd roundrect (at -2.575 1.5) (size 1.45 2) (layers "B.Cu") (roundrect_rratio 0.06896551724)
       (net 1 "GND") (pinfunction "MountPin") (pintype "passive") (tstamp e79480fa-c6ea-447a-9d13-7d2f8c5eca95))
-    (model "${KICAD6_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Pico-EZmate_78171-0004_1x04-1MP_P1.20mm_Vertical.wrl"
+    (model "${KIPRJMOD}/libraries/locallib.pretty/Pico-EZMATE-4-0781710004.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
-    )
-    (model "${KILIB}/ck-pcbs/libs/locallib.pretty/781710004.stp"
-      (offset (xyz 0 -0.25 1.4375))
-      (scale (xyz 1 1 1))
-      (rotate (xyz -90 0 0))
     )
   )
 
